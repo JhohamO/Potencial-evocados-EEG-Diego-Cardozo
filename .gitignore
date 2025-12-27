@@ -1,0 +1,28 @@
+# Carpetas confidenciales
+Archivos mat/*
+ArchivosBrainVision/*
+Datos/*
+Epochs/*
+Imagenes/*
+Limpios/*
+conectividad.xlsx
+diccionario_marcadores.json
+epochs_Cz-epo.fif
+epochs_F3-epo.fif
+epochs_P4-epo.fif
+Promedios_Diego_Cardozo.xlsx
+
+# Mantener placeholders
+!Archivos mat/.gitkeep
+!ArchivosBrainVision/.gitkeep
+!Datos/.gitkeep
+!Epochs/.gitkeep
+!Imagenes/.gitkeep
+!Limpios/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
